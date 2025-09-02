@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sports Shoes Section</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+        .carousel img {
+            height: 400px;
+            object-fit: cover;
+        }
+        .accordion-button {
+            background-color: #007bff;
+            color: white;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: #0056b3;
+        }
+        .accordion-body {
+            background-color: #e9ecef;
+        }
+        @media (max-width: 768px) {
+            .carousel img {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Sports Shoes Collection</h2>
+        
+        <!-- Bootstrap Carousel -->
+        <div id="sportsShoesCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="shoe1.jpg" class="d-block w-100" alt="Running Shoes">
+                </div>
+                <div class="carousel-item">
+                    <img src="shoe2.jpg" class="d-block w-100" alt="Basketball Shoes">
+                </div>
+                <div class="carousel-item">
+                    <img src="shoe3.jpg" class="d-block w-100" alt="Football Shoes">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#sportsShoesCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#sportsShoesCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+        
+        <!-- Bootstrap Accordion -->
+        <div class="accordion mt-4" id="sportsAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#runningShoes">
+                        Running Shoes
+                    </button>
+                </h2>
+                <div id="runningShoes" class="accordion-collapse collapse show" data-bs-parent="#sportsAccordion">
+                    <div class="accordion-body">
+                        Designed for comfort and durability, running shoes offer excellent cushioning and support for long-distance running.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#basketballShoes">
+                        Basketball Shoes
+                    </button>
+                </h2>
+                <div id="basketballShoes" class="accordion-collapse collapse" data-bs-parent="#sportsAccordion">
+                    <div class="accordion-body">
+                        With high ankle support and grip, basketball shoes provide stability and agility on the court.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#footballShoes">
+                        Football Shoes
+                    </button>
+                </h2>
+                <div id="footballShoes" class="accordion-collapse collapse" data-bs-parent="#sportsAccordion">
+                    <div class="accordion-body">
+                        Football shoes feature cleats for enhanced grip on the field, ensuring better control and speed.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

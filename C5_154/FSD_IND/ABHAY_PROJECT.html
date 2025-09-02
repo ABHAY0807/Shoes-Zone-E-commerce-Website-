@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-Up Page</title>
+    <style>
+        /* Add hover effect for the sign-up button */
+        .signup-button:hover {
+            background-color: #72a308;
+            transform: scale(1.05);
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        body {
+            background-color: #96b8c1;
+        }
+        .home-button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background: none;
+            color: rgb(255, 255, 255);
+            font-size: 16px;
+            text-decoration: none;
+            text-align: center;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+        .home-button:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head> 
+<body>
+    <div style="width: 300px; margin: 100px auto; color:#ccc; padding: 20px; border: 1px solid #ccc; background-color: #14638e; border-radius: 10px; box-shadow: 0 0 10px rgba(237, 239, 240, 0.1); text-align: center;">
+        <h2 style="margin-bottom: 20px;">Sign Up</h2>
+        <form onsubmit="showAlert(event)">
+            <label for="username" style="display: block; margin: 10px 0 5px;">Username:</label>
+            <input type="text" id="username" name="username" required style="width: calc(100% - 22px); padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px;">
+
+            <label for="email" style="display: block; margin: 10px 0 5px;">Email:</label>
+            <input type="email" id="email" name="email" required style="width: calc(100% - 22px); padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px;">
+
+            <label for="password" style="display: block; margin: 10px 0 5px;">Password:</label>
+            <input type="password" id="password" name="password" required style="width: calc(100% - 22px); padding: 10px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 5px;">
+
+            <button type="submit" class="signup-button" style="width: 100%; padding: 10px; background-color: #c5681c; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">Sign Up</button>
+        </form>
+
+        <!-- Go to Home Button -->
+        <a href="ma.html" class="home-button">Go to Home</a>
+    </div>
+
+    <script>
+        function showAlert(event) {
+            event.preventDefault(); // Prevents form submission
+            alert("Sign-up successful!");
+        }
+    </script>
+</body>
+</html>
